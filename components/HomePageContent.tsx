@@ -79,21 +79,6 @@ export default async function HomePageContent() {
                   </div>
                 </div>
                 <div className="col-lg-4">
-                  <div className="morning-wire-box text-white mb-4">
-                    <p className="morning-wire-eyebrow small fw-semibold mb-2">Issue 04 · April 2026</p>
-                    <h3 className="morning-wire-title mb-3">Education Today Magazine</h3>
-                    <p className="morning-wire-deck mb-4">
-                      The future of learning, classrooms reimagined, and the leaders shaping the next generation.
-                    </p>
-                    <div className="d-flex flex-column flex-sm-row gap-2 gap-sm-3">
-                      <a href="/weekly-news" className="btn morning-wire-btn-primary fw-semibold">
-                        Read more →
-                      </a>
-                      <Link href="/subscribe" className="btn morning-wire-btn-ghost fw-semibold">
-                        Subscribe
-                      </Link>
-                    </div>
-                  </div>
                   {home.mostRead.length ? (
                     <MostReadBlock articles={home.mostRead} title="Recent Blogs" />
                   ) : (

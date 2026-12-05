@@ -22,14 +22,14 @@ export default function PodcastsIndexPage() {
               ENN Podcasts
             </h1>
             <p className="news-hero-deck mb-0">
-              Knowledge Plus and other ENN shows will appear here once published from the admin panel.
+              Listen to Knowledge Plus and other ENN shows as new episodes go live.
             </p>
           </div>
         </section>
         <div className="container py-4 py-lg-5">
           <ComingSoonBlock
             title="Podcasts coming soon"
-            message="Add Knowledge Plus and other shows in admin — they will list here automatically. The Knowledge Plus TV banner on the homepage still comes from the backend promo."
+            message="New episodes coming soon."
           />
         </div>
       </main>
