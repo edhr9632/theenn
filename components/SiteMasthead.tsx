@@ -7,6 +7,7 @@ import SiteSearchButton from "./SiteSearchButton";
 import FestivalTopBarTicker from "./FestivalTopBarTicker";
 import SiteAskEnnBar from "./SiteAskEnnBar";
 import NavDropdown from "./NavDropdown";
+import MerryChristmasBar from "./MerryChristmasBar";
 import ThemeToggle from "./ThemeToggle";
 
 type SiteMastheadProps = {
@@ -26,6 +27,7 @@ export default function SiteMasthead({ activeNav, newsActive, breakingItems = []
       </div>
 
       <div className="site-masthead-sticky sticky-top">
+        <MerryChristmasBar />
         <div className="top-bar text-white py-2">
           <div className="container-fluid px-3 px-lg-4">
             <div className="d-flex flex-column flex-md-row align-items-center justify-content-md-between gap-2 gap-md-3">
@@ -112,6 +114,16 @@ export default function SiteMasthead({ activeNav, newsActive, breakingItems = []
                     <li><Link className="dropdown-item" href="/events/speakers">Speakers</Link></li>
                     <li><Link className="dropdown-item" href="/events/sponsors">Sponsors</Link></li>
                     <li><Link className="dropdown-item" href="/events/leader-bytes">Leader Bytes</Link></li>
+                    <li>
+                      <a
+                        className="dropdown-item"
+                        href="https://www.educationtoday.co/events/gallery/2026"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        Event Gallery
+                      </a>
+                    </li>
                   </NavDropdown>
                   <li className="nav-item">
                     <Link className={`nav-link px-3 fw-medium${activeNav === "insights" ? " active" : ""}`} href="/insights">

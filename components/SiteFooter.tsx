@@ -65,9 +65,20 @@ export default function SiteFooter() {
               <ul className="list-unstyled footer-link-list mb-0">
                 {footerCompanyLinks.map((link) => (
                   <li key={link.href}>
-                    <Link href={link.href} className="footer-link">
-                      {link.label}
-                    </Link>
+                    {link.href.startsWith("/") ? (
+                      <Link href={link.href} className="footer-link">
+                        {link.label}
+                      </Link>
+                    ) : (
+                      <a
+                        href={link.href}
+                        className="footer-link"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        {link.label}
+                      </a>
+                    )}
                   </li>
                 ))}
               </ul>
@@ -105,9 +116,20 @@ export default function SiteFooter() {
                 <ul className="footer-services-tags list-unstyled d-flex flex-wrap gap-2 mb-0">
                   {group.links.map((link) => (
                     <li key={link.label}>
-                      <Link href={link.href} className="footer-services-tag">
-                        {link.label}
-                      </Link>
+                      {link.href.startsWith("/") ? (
+                        <Link href={link.href} className="footer-services-tag">
+                          {link.label}
+                        </Link>
+                      ) : (
+                        <a
+                          href={link.href}
+                          className="footer-services-tag"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                        >
+                          {link.label}
+                        </a>
+                      )}
                     </li>
                   ))}
                 </ul>

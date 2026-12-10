@@ -27,6 +27,7 @@ export const footerServiceGroups: FooterServiceGroup[] = [
       { label: "Speakers", href: "/events/speakers" },
       { label: "Sponsors", href: "/events/sponsors" },
       { label: "Leader Bytes", href: "/events/leader-bytes" },
+      { label: "Event Gallery", href: "https://www.educationtoday.co/events/gallery/2026" },
       { label: "Newsletter Signup", href: "/newsletter" },
       { label: "Subscribe", href: "/subscribe" },
       { label: "About ENN", href: "/about" },
@@ -52,6 +53,7 @@ export const footerCompanyLinks: FooterLink[] = [
   { label: "Speakers", href: "/events/speakers" },
   { label: "Sponsors", href: "/events/sponsors" },
   { label: "Leader Bytes", href: "/events/leader-bytes" },
+  { label: "Event Gallery", href: "https://www.educationtoday.co/events/gallery/2026" },
   { label: "Newsletter", href: "/newsletter" },
   { label: "Subscribe", href: "/subscribe" },
 ];

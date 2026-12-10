@@ -2,22 +2,22 @@
 
 import { useEffect, useState } from "react";
 
-const UPCOMING_EVENTS = [
+const GALLERY_ITEMS = [
   {
-    text: "14th National Conference on K-12 Leadership 2026: Bengaluru — 7th December 2026. Get your ticket now.",
-    href: "https://educationtoday.co/events/13th-national-conference-bangalore",
+    text: "Relive Education Today summits and conference moments — browse the Event Gallery for 2026.",
+    href: "https://www.educationtoday.co/events/gallery/2026",
   },
 ] as const;
 
 export default function PromoAnnouncementBar() {
   const [index, setIndex] = useState(0);
   const [paused, setPaused] = useState(false);
-  const event = UPCOMING_EVENTS[index];
+  const item = GALLERY_ITEMS[index];
 
   useEffect(() => {
-    if (paused) return;
+    if (paused || GALLERY_ITEMS.length < 2) return;
     const timer = window.setInterval(() => {
-      setIndex((current) => (current + 1) % UPCOMING_EVENTS.length);
+      setIndex((current) => (current + 1) % GALLERY_ITEMS.length);
     }, 4500);
     return () => window.clearInterval(timer);
   }, [paused]);
@@ -25,7 +25,7 @@ export default function PromoAnnouncementBar() {
   return (
     <section
       className="promo-announcement-bar"
-      aria-label="Upcoming events"
+      aria-label="Event Gallery"
       onMouseEnter={() => setPaused(true)}
       onMouseLeave={() => setPaused(false)}
     >
@@ -34,23 +34,24 @@ export default function PromoAnnouncementBar() {
           <div className="promo-announcement-copy d-flex align-items-center gap-2 gap-md-3 min-w-0">
             <span className="promo-announcement-icon flex-shrink-0" aria-hidden="true">
               <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
-                <path d="M13 2.5a1.5 1.5 0 0 1 3 0v11a1.5 1.5 0 0 1-3 0zm-10 0a1.5 1.5 0 0 1 3 0v11a1.5 1.5 0 0 1-3 0zm4-1.5a1.5 1.5 0 0 1 3 0v14a1.5 1.5 0 0 1-3 0z" />
+                <path d="M6.002 5.5a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0" />
+                <path d="M2.002 1a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V3a2 2 0 0 0-2-2zm12 1a1 1 0 0 1 1 1v6.5l-3.777-1.947a.5.5 0 0 0-.577.093l-3.71 3.71-2.66-1.772a.5.5 0 0 0-.63.062L1.002 12V3a1 1 0 0 1 1-1z" />
               </svg>
             </span>
-            <span className="promo-announcement-badge">UPCOMING</span>
+            <span className="promo-announcement-badge">EVENT GALLERY</span>
             <div className="promo-announcement-slide" aria-live="polite">
-              <p key={event.href} className="promo-announcement-text mb-0">
-                {event.text}
+              <p key={item.href} className="promo-announcement-text mb-0">
+                {item.text}
               </p>
             </div>
           </div>
           <a
-            href={event.href}
+            href={item.href}
             target="_blank"
             rel="noopener noreferrer"
             className="promo-announcement-cta flex-shrink-0"
           >
-            GET TICKETS <span aria-hidden="true">→</span>
+            VIEW ET GALLERY <span aria-hidden="true">→</span>
           </a>
         </div>
       </div>

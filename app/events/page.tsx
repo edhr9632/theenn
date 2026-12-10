@@ -44,6 +44,14 @@ export default function EventsPage() {
               <Link className="events-filter-pill" href="/events/leader-bytes">
                 Leader Bytes
               </Link>
+              <a
+                className="events-filter-pill"
+                href="https://www.educationtoday.co/events/gallery/2026"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Event Gallery
+              </a>
             </nav>
           </div>
         </div>
