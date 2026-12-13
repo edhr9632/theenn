@@ -8,6 +8,7 @@ import FestivalTopBarTicker from "./FestivalTopBarTicker";
 import SiteAskEnnBar from "./SiteAskEnnBar";
 import NavDropdown from "./NavDropdown";
 import MerryChristmasBar from "./MerryChristmasBar";
+import ChristmasHangings from "./ChristmasHangings";
 import ThemeToggle from "./ThemeToggle";
 
 type SiteMastheadProps = {
@@ -28,7 +29,8 @@ export default function SiteMasthead({ activeNav, newsActive, breakingItems = []
 
       <div className="site-masthead-sticky sticky-top">
         <MerryChristmasBar />
-        <div className="top-bar text-white py-2">
+        <div className="top-bar top-bar--xmas text-white py-2">
+          <ChristmasHangings />
           <div className="container-fluid px-3 px-lg-4">
             <div className="d-flex flex-column flex-md-row align-items-center justify-content-md-between gap-2 gap-md-3">
               <span className="top-bar-live small fw-semibold text-uppercase d-inline-flex align-items-center gap-2 flex-shrink-0">
@@ -55,7 +57,7 @@ export default function SiteMasthead({ activeNav, newsActive, breakingItems = []
           </div>
         </div>
 
-        <header className="main-header border-bottom">
+        <header className="main-header main-header--xmas border-bottom">
           <nav className="navbar navbar-expand-lg navbar-light py-2 py-lg-3">
             <div className="container">
               <Link className="navbar-brand site-brand-lockup py-0 me-lg-4" href="/" aria-label="Education News Network home">

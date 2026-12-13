@@ -9,6 +9,7 @@ import AskEnnOverlay from "@/components/AskEnnOverlay";
 import EnnAssistant from "@/components/EnnAssistant";
 import FloatingNowPlayingLoader from "@/components/FloatingNowPlayingLoader";
 import FestivalPopup from "@/components/FestivalPopup";
+import ChristmasPreloader from "@/components/ChristmasPreloader";
 import { buildPageMetadata, siteSeo } from "@/lib/seo";
 import { PAGE_SEO } from "@/lib/seoKeywords";
 import { THEME_BOOTSTRAP_SCRIPT } from "@/components/ThemeToggle";
@@ -103,6 +104,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
         <BootstrapClient />
+        <ChristmasPreloader />
         {children}
         <ConditionalSiteFooter />
         <FloatingNowPlayingLoader />
